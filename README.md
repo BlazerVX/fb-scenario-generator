@@ -50,6 +50,7 @@ Found a bug, a rules mistake or have an idea?
 ## Credits
 
 - App design and code: **BlazerVX** (Para Bellum Vanguard)
+- Built with help from **Claude**, Anthropic's AI assistant
 - Inspired by **PTWookie**'s original First Blood scenario generator
 - App icon: Old Dominion miniature painted by **Marg (@margzorz)**
 - Scenario rules, maps and artwork: © Para Bellum Wargames, used with permission as fan-made community content

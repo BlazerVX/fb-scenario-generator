@@ -40,6 +40,13 @@ The app icon is an Old Dominion miniature from Para Bellum, painted by Marg (@ma
 2. In `sw.js`, bump `VERSION` (e.g. `fbgen-v1.0.1`).
 3. Commit. Installed copies pick up the update the next time they open online.
 
+## Contact
+
+Found a bug, a rules mistake or have an idea?
+
+- Open an issue: https://github.com/BlazerVX/fb-scenario-generator/issues
+- Or email BlazerVX: blazervx dot gaming at gmail dot com
+
 ## Credits
 
 - App design and code: **BlazerVX** (Para Bellum Vanguard)

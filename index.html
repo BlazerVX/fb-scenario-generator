@@ -415,7 +415,7 @@ html{scroll-padding-top:140px}
         <p>2 Players, <b>1,000 points</b> each, on a 4'×4' Battlefield with wintry Terrain.</p>
 
         <h4>Setting up the Board</h4>
-        <p><b>Gift Piles:</b> divide the Battlefield into a 4×4 grid of 12" squares. Place a Gift Pile on each of the nine points where the inner grid lines cross (12", 24" and 36" from the table edges). Each Gift Pile is the center of a <b>6" Critical Site</b>. Gift Piles are decorative: like any Critical Site they are ignored for Movement and Line of Sight. If the boxes get in the way of a model, nudge the boxes.</p>
+        <p><b>Gift Piles:</b> divide the Battlefield into a 4×4 grid of 12" squares. Place a Gift Pile on each of the nine points where the inner grid lines cross (12", 24" and 36" from the table edges). Each Gift Pile is the center of a <b>6" Critical Site</b>. Gift Piles are decorative and, like any Critical Site, ignored for Movement and Line of Sight. If the boxes get in a model's way, nudge them.</p>
         <p><b>Seu-Grin</b> is Placed in contact with the central Gift Pile.</p>
         <svg class="nf-board" viewBox="0 0 480 536" role="img" aria-label="Silent Night battlefield map">
           <text x="240" y="18" text-anchor="middle" font-size="16" fill="#2a2117" class="svg-sc">Player 2 table edge</text>
@@ -449,40 +449,40 @@ html{scroll-padding-top:140px}
         <p>Each Player's Deployment Zone is the 12"×12" corner <b>to the right of their own table edge</b>, so the two zones sit in opposite corners.</p>
 
         <h4>Territory</h4>
-        <p><b>Deployment:</b> roll for Priority as normal (RB p.48). The First Player chooses a Deployment Zone and the first Tactic. Players then alternate Placing Command Cards wholly within their Deployment Zone, further than 9" from any Enemy Command Cards, then alternate Revealing them as normal.</p>
+        <p><b>Deployment:</b> roll for Priority as normal (RB p.48). The First Player picks a Deployment Zone and the first Tactic. Players alternate Placing Command Cards wholly within their zone, further than 9" from Enemy Command Cards, then alternate Revealing them.</p>
 
         <h4>Tactics</h4>
-        <p>Starting with the First Player, each Player chooses one Tactic. Each Player must choose a different one.</p>
+        <p>Starting with the First Player, each Player chooses a different Tactic.</p>
         <ul>
           <li><b>Sleigh Bells:</b> during the first Round, you are automatically the Supremacy Player.</li>
           <li><b>Stocking Stuffer:</b> after Deployment, place one of your gift tags on any Gift Pile.</li>
-          <li><b>Checking It Twice:</b> once per Battle, during a Victory Phase before declaring, move one of your gift tags to a different Gift Pile (one that does not already hold one of your tags).</li>
+          <li><b>Checking It Twice:</b> once per Battle, during a Victory Phase before declaring, move one of your gift tags to a Gift Pile that doesn't already hold one.</li>
         </ul>
 
         <h4>Scenario Rules</h4>
-        <p><b>Wish Lists:</b> before Deployment, each Player secretly draws one of the six Wish Lists at random. The two Players must draw different lists. Keep yours hidden until you declare or the Battle ends.</p>
-        <p>Each Wish List is drawn <b>as you see the table from your own table edge</b>: the top row is furthest from you. Your Deployment Zone is the shaded corner at the <b>bottom right</b>, the Enemy's is at the <b>top left</b>. Every list holds exactly 5 Gift Piles (large red dots).</p>
+        <p><b>Wish Lists:</b> before Deployment, each Player secretly draws a different Wish List at random and keeps it hidden until they declare or the Battle ends.</p>
+        <p>Each list shows the table <b>as you see it from your own edge</b>: top row furthest away, your Deployment Zone bottom right (red), the Enemy's top left (green). Every list has exactly 5 Gift Piles (large red dots).</p>
         <div class="nf-lists" id="nf-lists"></div>
         <div class="center" style="margin:6px 0 14px; gap:10px; flex-wrap:wrap;">
           <button type="button" class="mini-btn" id="nf-draw">🎲 Secret draw for both</button>
         </div>
         <div id="nf-draw-out"></div>
-        <p><b>Gift Tags:</b> each Player needs about 9 gift tags in their own colour. In each Victory Phase, place one of your tags on every Gift Pile you are Seizing (DS p.7: non-Broken Warriors at least partially within contribute, Warriors on a Vantage Point never do, the higher total of remaining Wounds Seizes it, otherwise it is Contested). Contested Piles gain no tags. A Pile can hold both Players' tags, but never more than one tag per Player. Tags stay until removed.</p>
-        <p><b>Untag:</b> (Out of Combat Action) Remove one of your own gift tags from a Gift Pile this Warrior is at least partially within.</p>
-        <p><b>Supremacy Ties:</b> this Scenario has no Victory Points. If the Supremacy Roll is a draw, the Player with fewer gift tags on the Battlefield chooses who will be the Supremacy Player. If still tied, Re-Roll.</p>
-        <p><b>Who Invited Him?:</b> Seu-Grin belongs to neither Warband. Each Round the Player who is <i>not</i> the Supremacy Player controls him: he is Friendly to their Warband for now, they take his Command Card, Activate him as one of their own Warriors and perform his Command Ability. He never contributes to Seizing a Gift Pile, and never benefits from or grants the controlling Warband's Army Rules or Draw Events (such as Exertion). When control of Seu-Grin changes, he and any Warriors that are now Friendly to him are no longer Engaged; nobody is Driven Back.</p>
-        <p><b>Christmas Miracle:</b> the Player whose Warrior Slays Seu-Grin may immediately place one of their gift tags on any Gift Pile, or remove one of their own tags from any Gift Pile.</p>
-        <p><b>Return of Seu-Grin:</b> if Seu-Grin is Slain, then once Supremacy is decided in the next Round, the Player who controls him that Round immediately Places him anywhere further than 6" from all Warriors. He Activates as normal.</p>
+        <p><b>Gift Tags:</b> each Player needs about 9 gift tags in their own colour. In each Victory Phase, place one of your tags on every Gift Pile you are Seizing, using the normal Critical Site rule (DS p.7): non-Broken Warriors at least partly inside and not on a Vantage Point count, and the higher total of remaining Wounds Seizes it; a tie is Contested and gains no tags. A Pile holds at most one tag per Player. Tags stay until removed.</p>
+        <p><b>Untag:</b> (Out of Combat Action) Remove one of your gift tags from a Gift Pile this Warrior is at least partly within.</p>
+        <p><b>Supremacy Ties:</b> there are no Victory Points, so on a drawn Supremacy Roll the Player with fewer gift tags on the Battlefield chooses the Supremacy Player. If still tied, Re-Roll.</p>
+        <p><b>Who Invited Him?:</b> Seu-Grin belongs to neither Warband. Each Round the Player who is <i>not</i> the Supremacy Player controls him: he is Friendly to their Warband for now, and they take his Command Card, Activate him as one of their own Warriors and perform his Command Ability. He never Seizes Gift Piles, and never gains or grants the controlling Warband's Army Rules or Draw Events (such as Exertion). When control changes, he stops being Engaged with Warriors now Friendly to him; nobody is Driven Back.</p>
+        <p><b>Christmas Miracle:</b> whoever Slays Seu-Grin may immediately place one of their gift tags on any Gift Pile, or remove one of their own from any Gift Pile.</p>
+        <p><b>Return of Seu-Grin:</b> if Seu-Grin is Slain, once Supremacy is decided next Round his new controller Places him anywhere further than 6" from all Warriors. He Activates as normal.</p>
 
         <h4>Mission: Victory Phase</h4>
-        <p>After removing Command Cards with no Warriors left, Players place gift tags on the Gift Piles they are Seizing. From the end of the <b>third Round</b> onward, each Player may then declare their Wish List filled. Both decide at the same time (for example, by revealing a closed fist that does or does not hold a gift tag).</p>
+        <p>After removing Command Cards with no Warriors left, place gift tags on the Gift Piles you are Seizing. From the end of the <b>third Round</b>, each Player may then declare their Wish List filled. Both decide at the same time (for example, a closed fist that does or doesn't hold a gift tag).</p>
         <ul>
-          <li>Tags on <b>exactly</b> your Wish List's Gift Piles, no more and no less: you win the Battle!</li>
-          <li>Wrong: reveal nothing, remove 3 of your own tags of your choice (or all of them if you have fewer), and play on.</li>
-          <li>Both declare correctly in the same Victory Phase: Seu-Grin steals Christmas and both Players lose!</li>
+          <li>Your tags on <b>exactly</b> your Wish List's Gift Piles, no more and no less: you win!</li>
+          <li>Wrong: reveal nothing, remove 3 of your tags of your choice (or all if you have fewer), and play on.</li>
+          <li>Both right in the same Victory Phase: Seu-Grin steals Christmas and both Players lose!</li>
         </ul>
         <h4>Mission: End of Battle</h4>
-        <p>If no one has won after 6 Rounds, both Players reveal their Wish Lists. Score +1 for each of your tags on a Pile from your list and −1 for each of your tags on any other Pile. Highest score wins. If the scores are tied, Seu-Grin wins and everybody gets coal.</p>
+        <p>If no one has won after 6 Rounds, reveal both Wish Lists. Score +1 for each of your tags on a Pile from your list and −1 for each on any other Pile. Highest score wins; a tie means Seu-Grin wins and everybody gets coal.</p>
 
         <div class="nf-card">
           <div class="nf-hd"><span>Nick Claus, Jolly Paragon [FB]</span><span>115 Points</span></div>

@@ -244,6 +244,9 @@ details.acc .in ul,details.acc .in ol{padding-left:22px}
 #v-fun .rules h4{color:var(--red);font-size:1.05rem;margin:14px 0 2px}
 #v-fun .rule-quote{background:var(--bann);color:var(--cream);border-left:5px solid var(--red);padding:12px 14px;font-style:italic;margin:6px 0 12px}
 #v-fun .app-tip{color:var(--mu);font-size:.92rem;font-style:italic}
+#v-fun .nf-print{margin:.6em 0 .9em;padding:.55em .8em;border:1px dashed #a8812f;border-radius:8px;background:rgba(255,250,235,.6)}
+#v-fun .nf-print a{font-weight:600;color:#8e1f1f;text-decoration:underline}
+#v-fun .nf-print small{color:var(--mu)}
 #v-fun .mini-btn{border:1px solid #000;background:var(--bann);color:var(--cream);padding:9px 16px;font-family:var(--head);letter-spacing:.06em;font-size:1rem;min-height:44px}
 #v-fun .center{display:flex;justify-content:center}
 .nf-board{display:block;width:100%;max-width:420px;height:auto;margin:10px auto 0;background:var(--paper);padding:8px;border:1px solid var(--ln)}
@@ -410,6 +413,7 @@ html{scroll-padding-top:140px}
         <div class="rule-quote">Snow lies thick on the field and the gifts lie scattered across it, nine piles of them, wrapped and ribboned and utterly unguarded. Every Warband has come with a Wish List and every Warband means to fill it. Somewhere among the piles, small and green and spiteful, Seu-Grin is already at work.</div>
 
         <p class="app-tip"><b>A Fan-made Community Project by BlazerVX.</b> Unofficial. Not a Para Bellum product. It uses Para Bellum's <b>Festive Loot Gnome</b> scenario for Conquest: The Last Argument of Kings (TLAOK) as its base, with characters adapted from <b>Festive and Mean</b>, reworked for First Blood. Casual and narrative play only; not for tournament use.</p>
+        <p class="nf-print"><a href="files/Silent-Night-Wish-List-Cards.pdf" target="_blank" rel="noopener" download>🎁 Print the Wish List cards (PDF, 4 pages: 2-player and Team Edition)</a><br><small>Print double-sided, flip on the long edge, on heavy cardstock.</small></p>
 
         <h4>How many Players?</h4>
         <p>2 Players, <b>1,000 points</b> each, on a 4'×4' Battlefield with wintry Terrain.</p>
@@ -1715,6 +1719,26 @@ render();
 if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
   addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
 }
+</script>
+<script>
+/* Wish List cards PDF: plain link on GitHub Pages; inside the Claude artifact viewer, save through the downloads capability. */
+(function(){
+  var DL; var inClaude = !!(window.claude && typeof window.claude.use === "function");
+  if (inClaude) { window.claude.use("downloads").then(function(d){ DL = d; }, function(){ DL = null; }); }
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest(".nf-print a");
+    if (!a || !inClaude) return;
+    e.preventDefault();
+    var note = a.parentNode.querySelector(".nf-msg");
+    if (!note) { note = document.createElement("small"); note.className = "nf-msg"; note.style.display = "block"; a.parentNode.appendChild(note); }
+    if (!DL) { note.textContent = "Downloads aren't available in this view. Open the app on GitHub Pages to print the cards."; return; }
+    note.textContent = "Preparing the PDF…";
+    fetch(a.getAttribute("href")).then(function(r){ if (!r.ok) throw new Error("fetch"); return r.blob(); })
+      .then(function(b){ return DL.save({ filename: "Silent-Night-Wish-List-Cards.pdf", data: b }); })
+      .then(function(){ note.textContent = ""; })
+      .catch(function(err){ note.textContent = (err && err.code === "declined") ? "" : "Couldn't save the PDF here. Open the app on GitHub Pages to print the cards."; });
+  });
+})();
 </script>
 </body>
 </html>
